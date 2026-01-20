@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" 
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="imagen/grautec.ico" type="image/x-icon">
+        <title>Z.E.R.Ø.</title>
+    </head>
+    <body>
+        <header>
+            <h1>Z.E.R.Ø.</h1>
+            <h2>Zelar pela Eficiência dos Resultados Operacionais</h2>
+            <picture>
+                <img src="imagen/zerureusupng-removebg-preview.png" 
+                    alt="Logo da empresa Z.E.R.Ø." 
+                    width="1000" height="1000">
+            </picture>
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato" class="btn-contato">Contato</a>
+            </nav>
+        </header>
+        <main>
+            <section id="inicio" class="comeco">
+                <h1>Bem-Vindo</h1>
+                <p>Este é o espaço que nossa empresa reservou para apresentar a 
+                    nossos clientes todas as soluções que podemos oferecer,
+                    Esperamos estabelecer uma parceria duradoura que elevará o
+                    patamar de sua empresa no mercado </p>
+            </section>
+            <section id="sobre" class="container bg-light">
+                <h2>Sobre Nós</h2>
+                <p>Somos uma empresa especializada em ajudar negócios a otimizar
+                    suas operações através de soluções digitais inovadoras.
+                    Nossa missão é transformar processos tradicionais em fluxos
+                    de trabalho eficientes e automatizados.</p>
+            </section>
+            <section id="servicos" class="container">
+                <h2>Nossos Serviços</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3>Automatização de Processos</h3>
+                        <p>Automatizamos os processos irregulares com softwares
+                            fornecidos pela Z. E. R. Ø afim de manter o controle
+                            da gestão fluído e coerente com nosso cliente.</p>
+                        <a href="#nossoContato" class="card-link">Saiba Mais <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3>Implementação de Software de Gestão</h3>
+                        <p>Oferecemos serviços completos de implementação de
+                            softwares de gestão, auxiliando na configuração e
+                            integração das melhores soluções para processos
+                            internos de forma que seja condizente a cada perfil
+                            da empresa.</p>
+                        <a href="#nossoContato" class="card-link">Saiba Mais <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </div>
+                        <h3>Análise e Otimização de Fluxos de Trabalho</h3>
+                        <p>Fazemos uma análise minuciosa sobre o fluxo de
+                            trabalho do nosso parceiro e aperfeiçoarmos com os
+                            softwares escolhidos, mantendo a produtividade
+                            regular e eficiente.</p>
+                        <a href="#nossoContato" class="card-link">Saiba Mais <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+                        <h3>Treinamento e Suporte Técnico</h3>
+                        <p>Realizamos treinamentos técnicos em módulos para os
+                            profissionais que vão utilizar dos recursos
+                            propostos e garantiremos suporte técnico em caso de
+                            problemas ou irregularidades do sistema.</p>
+                        <a href="#nossoContato" class="card-link">Saiba Mais <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </section>
+            <section id="contato" class="contact">
+                <h2>Contato</h2>
+                <p>Para mais informações sobre nossos serviços, entre em contato
+                    conosco:</p>
+                <p>Email: contato@consultoriazero.com.br</p>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2026 Z.E.R.Ø. Todos os direitos reservados.</p>
+            <section id="nossoContato" class="container">
+                <h2>Fale Conosco</h2>
+                <form id="formContato" method="POST" name="formulario" 
+                    action="https://formsubmit.co/your@email.com">
+                    <label for="nome">Nome:</label>
+                    <input 
+                        type="text"
+                        id="nome"
+                        name="name"
+                        placeholder="Seu nome completo" required>
+
+                    <label for="email">E-mail:</label>
+                    <input 
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="seu@email.com" required>
+
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea 
+                        id="mensagem"
+                        name="message"
+                        placeholder="Como podemos ajudar?" required></textarea>
+
+                    <button type="button" id="btnEnviar" class="botão" 
+                        onclick="validarFormulario()">Enviar 
+                        Mensagem</button>
+                </form>
+            </section>
+
+            <div class="social-icons">
+                <a href="https://www.instagram.com/zero.consultoria/" 
+                    target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/zeroconsultoria/" 
+                    target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+
+        </footer>
+        <a href="https://wa.me/553195934278" class="btn-whatsapp" 
+            target="_blank">
+            <img 
+                src="imagen/whatsblue.jpg"
+                alt="Botão WhatsApp">
+        </a>
+        <script src="script.js"></script>
+    </body>
+</html>
